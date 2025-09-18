@@ -7,10 +7,10 @@ public class Main {
     final double INTEREST_RATE = 0.17;
 
     double month1 = cardBalance + (cardBalance * INTEREST_RATE);
-        System.out.println(month1);
+        System.out.println("The balance after 1 month is: " + month1);
 
     double month2 = month1 + (month1 * INTEREST_RATE);
-        System.out.println(month2);
+        System.out.println("The balance after 2 months is: " + month2);
 
 
 
